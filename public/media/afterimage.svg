@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700">
+  <defs>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f5f5f2" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#ff5c68" stop-opacity="0.5"/>
+      <stop offset="0.55" stop-color="#e21d2f" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#e21d2f" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#f5f5f2" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="700" fill="#07080b"/>
+  <rect width="1600" height="700" fill="url(#grid)"/>
+  <rect x="740" y="0" width="120" height="700" fill="url(#beam)"/>
+  <g fill="none" stroke="#f5f5f2">
+    <path d="M120 480 H0 M0 380 H150 M1180 480 H1600 M1600 360 H1290" stroke-opacity="0.35"/>
+    <path d="M120 360 H0 M0 280 H150 M1180 360 H1600 M1600 280 H1290" stroke-opacity="0.22"/>
+    <path d="M120 240 H0 M0 180 H150 M1180 240 H1600 M1600 180 H1290" stroke-opacity="0.12"/>
+  </g>
+  <path d="M0 700 L0 0 L1600 0 L1600 700 Z" fill="none"/>
+  <g transform="translate(-90 0)">
+    <path d="M0 500 L170 500 L240 620 L420 620 L420 660 L0 660 Z" fill="#0a0d12" stroke="#232b38" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(-180 20) scale(0.97)">
+    <path d="M0 500 L170 500 L240 620 L420 620 L420 660 L0 660 Z" fill="#0a0d12" stroke="#232b38" stroke-width="1.5" opacity="0.5"/>
+  </g>
+  <g transform="translate(-270 40) scale(0.94)">
+    <path d="M0 500 L170 500 L240 620 L420 620 L420 660 L0 660 Z" fill="#0a0d12" stroke="#232b38" stroke-width="1.5" opacity="0.28"/>
+  </g>
+  <g transform="translate(90 0)">
+    <path d="M1180 500 L1350 500 L1420 620 L1600 620 L1600 660 L1180 660 Z" fill="#0a0d12" stroke="#232b38" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(180 20) scale(0.97)">
+    <path d="M1180 500 L1350 500 L1420 620 L1600 620 L1600 660 L1180 660 Z" fill="#0a0d12" stroke="#232b38" stroke-width="1.5" opacity="0.5"/>
+  </g>
+  <g transform="translate(270 40) scale(0.94)">
+    <path d="M1180 500 L1350 500 L1420 620 L1600 620 L1600 660 L1180 660 Z" fill="#0a0d12" stroke="#232b38" stroke-width="1.5" opacity="0.28"/>
+  </g>
+  <g stroke="#f5f5f2" stroke-opacity="0.4">
+    <path d="M40 90 V40 H90"/>
+    <path d="M1560 90 V40 H1510"/>
+    <path d="M40 610 V660 H90"/>
+    <path d="M1560 610 V660 H1510"/>
+  </g>
+  <text x="40" y="34" fill="#8a8f99" font-family="monospace" font-size="20" letter-spacing="6">AFTERIMAGE — 02:14:08</text>
+</svg>

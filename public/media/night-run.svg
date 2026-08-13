@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="trail" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#e21d2f" stop-opacity="0"/>
+      <stop offset="0.7" stop-color="#e21d2f" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ff5c68" stop-opacity="0.95"/>
+    </linearGradient>
+    <radialGradient id="horizon" cx="0.5" cy="0.62" r="0.55">
+      <stop offset="0" stop-color="#e21d2f" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#e21d2f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cityglow" cx="0.74" cy="0.5" r="0.42">
+      <stop offset="0" stop-color="#1687ff" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#1687ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#f5f5f2" stroke-opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="#07080b"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <rect width="1600" height="900" fill="url(#horizon)"/>
+  <rect width="1600" height="900" fill="url(#cityglow)"/>
+  <line x1="0" y1="520" x2="1600" y2="520" stroke="#f5f5f2" stroke-opacity="0.12"/>
+  <g fill="#0a0d12" stroke="#232b38" stroke-width="1">
+    <rect x="1020" y="300" width="90" height="220"/>
+    <rect x="1110" y="360" width="70" height="160"/>
+    <rect x="1180" y="250" width="100" height="270"/>
+    <rect x="1280" y="330" width="60" height="190"/>
+    <rect x="1340" y="400" width="120" height="120"/>
+  </g>
+  <g fill="#0a0d12" stroke="#232b38" stroke-width="1">
+    <rect x="60" y="380" width="80" height="140"/>
+    <rect x="140" y="310" width="60" height="210"/>
+    <rect x="200" y="420" width="110" height="100"/>
+  </g>
+  <path d="M720 520 L880 520 L1350 900 L200 900 Z" fill="#0a0d12" stroke="#232b38" stroke-width="1.5"/>
+  <path d="M800 560 L700 900" stroke="#f5f5f2" stroke-opacity="0.15" stroke-dasharray="26 22" stroke-width="2"/>
+  <path d="M800 560 L920 900" stroke="#f5f5f2" stroke-opacity="0.15" stroke-dasharray="26 22" stroke-width="2"/>
+  <path d="M300 900 C 500 620, 700 540, 1060 470" fill="none" stroke="url(#trail)" stroke-width="7" filter="url(#glow)"/>
+  <circle cx="1060" cy="470" r="9" fill="#ff5c68" filter="url(#glow)"/>
+  <g stroke="#f5f5f2" stroke-opacity="0.35">
+    <path d="M40 90 V40 H90"/>
+    <path d="M1560 90 V40 H1510"/>
+    <path d="M40 810 V860 H90"/>
+    <path d="M1560 810 V860 H1510"/>
+  </g>
+  <text x="40" y="34" fill="#8a8f99" font-family="monospace" font-size="20" letter-spacing="6">R//06 — NIGHT RUN</text>
+</svg>
